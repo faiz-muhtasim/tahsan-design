@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tahsan Design – Professional printing and design services. If it's thinkable, it's printable." />
+  <title>Tahsan Design | Professional Printing & Design</title>
+
+  <!-- Google Fonts: Playfair Display (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="Tahsan Design Home">
+        <span class="logo-tahsan">tahsan</span><span class="logo-design">DESIGN</span><sup class="logo-reg">®</sup>
+      </a>
+
+      <!-- Desktop nav links -->
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#home"     class="nav-link active">Home</a>
+        <a href="#about"    class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#gallery"  class="nav-link">Gallery</a>
+        <a href="#contact"  class="nav-link">Contact</a>
+      </nav>
+
+      <!-- CTA + hamburger -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary nav-cta">Get a Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile drawer -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+      <a href="#home"     class="mobile-link">Home</a>
+      <a href="#about"    class="mobile-link">About</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#gallery"  class="mobile-link">Gallery</a>
+      <a href="#contact"  class="mobile-link">Contact</a>
+      <a href="#contact"  class="btn btn-primary mobile-cta">Get a Quote</a>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <!-- Decorative colour bands (mimic the poster stripes) -->
+    <div class="hero-stripes" aria-hidden="true">
+      <div class="stripe stripe-green"></div>
+      <div class="stripe stripe-blue"></div>
+      <div class="stripe stripe-red"></div>
+      <div class="stripe stripe-orange"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Professional Printing &amp; Design Studio</p>
+        <h1 class="hero-headline">
+          If it's <em>Thinkable,</em><br />it's <span class="highlight">Printable.</span>
+        </h1>
+        <p class="hero-sub">
+          From business cards to mega banners — we bring your ideas to life
+          with precision, colour, and craftsmanship.
+        </p>
+        <div class="hero-ctas">
+          <a href="#services" class="btn btn-primary btn-lg">Explore Services</a>
+          <a href="#gallery"  class="btn btn-outline btn-lg">View Portfolio</a>
+        </div>
+      </div>
+
+      <!-- Decorative pencil illustration block -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card-stack">
+          <div class="hcard hcard-1">Business Cards</div>
+          <div class="hcard hcard-2">Banners</div>
+          <div class="hcard hcard-3">Brochures</div>
+        </div>
+        <div class="hero-badge">
+          <span class="badge-number">500+</span>
+          <span class="badge-label">Satisfied Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <span class="scroll-dot"></span>
+    </div>
+  </section>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Business Cards</span><span class="sep">·</span>
+      <span>Brochures</span><span class="sep">·</span>
+      <span>Posters</span><span class="sep">·</span>
+      <span>Banners</span><span class="sep">·</span>
+      <span>Stickers</span><span class="sep">·</span>
+      <span>Magazines</span><span class="sep">·</span>
+      <span>Book Covers</span><span class="sep">·</span>
+      <span>Calendars</span><span class="sep">·</span>
+      <span>Flyers</span><span class="sep">·</span>
+      <span>DVD Covers</span><span class="sep">·</span>
+      <span>Hang Tags</span><span class="sep">·</span>
+      <span>Labels</span><span class="sep">·</span>
+      <!-- duplicate for seamless loop -->
+      <span>Business Cards</span><span class="sep">·</span>
+      <span>Brochures</span><span class="sep">·</span>
+      <span>Posters</span><span class="sep">·</span>
+      <span>Banners</span><span class="sep">·</span>
+      <span>Stickers</span><span class="sep">·</span>
+      <span>Magazines</span><span class="sep">·</span>
+      <span>Book Covers</span><span class="sep">·</span>
+      <span>Calendars</span><span class="sep">·</span>
+      <span>Flyers</span><span class="sep">·</span>
+      <span>DVD Covers</span><span class="sep">·</span>
+      <span>Hang Tags</span><span class="sep">·</span>
+      <span>Labels</span><span class="sep">·</span>
+    </div>
+  </div>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+
+      <!-- Visual side -->
+      <div class="about-visual">
+        <div class="about-accent-block" aria-hidden="true">
+          <div class="ab-card ab-green">
+            <i class="fa-solid fa-print"></i>
+            <p>Print Ready</p>
+          </div>
+          <div class="ab-card ab-blue">
+            <i class="fa-solid fa-palette"></i>
+            <p>Color Perfect</p>
+          </div>
+          <div class="ab-card ab-red">
+            <i class="fa-solid fa-bolt"></i>
+            <p>Fast Delivery</p>
+          </div>
+        </div>
+        <div class="about-quote-bubble">
+          <p>"Let Knowledge lead you to success"</p>
+        </div>
+      </div>
+
+      <!-- Text side -->
+      <div class="about-text">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2 class="section-title">A Studio Built on <em>Craft &amp; Colour</em></h2>
+        <p class="about-body">
+          Tahsan Design is Dhaka's trusted destination for premium printing and graphic design.
+          With years of expertise and a passion for perfection, we transform your concepts into
+          tangible, stunning printed materials — from a single visiting card to an entire
+          brand collateral suite.
+        </p>
+        <p class="about-body">
+          We believe every print job tells a story. Our state-of-the-art equipment,
+          combined with sharp creative minds, ensures that story is told beautifully —
+          every single time.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">10<sup>+</sup></span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">500<sup>+</sup></span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">50<sup>+</sup></span>
+            <span class="stat-label">Print Services</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section section-alt" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Print</p>
+        <h2 class="section-title">Our <em>Services</em></h2>
+        <p class="section-desc">From concept to finished product — we handle it all.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" data-color="green">
+          <div class="service-icon"><i class="fa-solid fa-id-card"></i></div>
+          <h3>Business Cards</h3>
+          <p>Standard, folded, rounded, spot-UV — make the first impression count.</p>
+        </div>
+
+        <div class="service-card" data-color="blue">
+          <div class="service-icon"><i class="fa-solid fa-scroll"></i></div>
+          <h3>Flyers &amp; Brochures</h3>
+          <p>Tri-fold, bi-fold, leaflets — crisp print that communicates your brand.</p>
+        </div>
+
+        <div class="service-card" data-color="red">
+          <div class="service-icon"><i class="fa-solid fa-image"></i></div>
+          <h3>Posters &amp; Banners</h3>
+          <p>Indoor, outdoor, roll-up, standing banners — any size, any surface.</p>
+        </div>
+
+        <div class="service-card" data-color="orange">
+          <div class="service-icon"><i class="fa-solid fa-book"></i></div>
+          <h3>Books &amp; Magazines</h3>
+          <p>Multi-page booklets, catalogues, reports, and full magazines.</p>
+        </div>
+
+        <div class="service-card" data-color="green">
+          <div class="service-icon"><i class="fa-solid fa-tag"></i></div>
+          <h3>Labels &amp; Stickers</h3>
+          <p>Custom labels, product stickers, CD/DVD covers, and hang tags.</p>
+        </div>
+
+        <div class="service-card" data-color="blue">
+          <div class="service-icon"><i class="fa-solid fa-calendar-days"></i></div>
+          <h3>Calendars</h3>
+          <p>Desk, wall, and pocket calendars — personalised for your brand.</p>
+        </div>
+
+        <div class="service-card" data-color="red">
+          <div class="service-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <h3>Cards &amp; Stationery</h3>
+          <p>Greeting cards, invitation cards, letterheads, and envelopes.</p>
+        </div>
+
+        <div class="service-card" data-color="orange">
+          <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+          <h3>Custom Design</h3>
+          <p>Logo design, brand identity, layout, and illustration services.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Portfolio</p>
+        <h2 class="section-title">Work We're <em>Proud Of</em></h2>
+        <p class="section-desc">A glimpse into the projects we've brought to life.</p>
+      </div>
+
+      <!-- Filter buttons -->
+      <div class="gallery-filters" role="group" aria-label="Filter gallery">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cards">Cards</button>
+        <button class="filter-btn" data-filter="banner">Banners</button>
+        <button class="filter-btn" data-filter="book">Books</button>
+        <button class="filter-btn" data-filter="sticker">Stickers</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <div class="gallery-item" data-cat="cards">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #2DB84B 0%, #1a8a35 100%);">
+            <i class="fa-solid fa-id-card gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>Business Card Design</p>
+            <span>Cards &amp; Stationery</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="banner">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #E63329 0%, #b01f1a 100%);">
+            <i class="fa-solid fa-flag gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>Event Roll-Up Banner</p>
+            <span>Banners</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="book">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #1E5CB3 0%, #154285 100%);">
+            <i class="fa-solid fa-book-open gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>Corporate Annual Report</p>
+            <span>Books &amp; Magazines</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="sticker">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #F5821F 0%, #c05e0f 100%);">
+            <i class="fa-solid fa-certificate gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>Product Label Set</p>
+            <span>Stickers &amp; Labels</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="cards">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #2DB84B 60%, #F5821F 100%);">
+            <i class="fa-solid fa-envelope gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>Invitation Card Suite</p>
+            <span>Cards &amp; Stationery</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="banner">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #1E5CB3 0%, #E63329 100%);">
+            <i class="fa-solid fa-bullhorn gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>Outdoor Flex Banner</p>
+            <span>Banners</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="book">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #E63329 0%, #2DB84B 100%);">
+            <i class="fa-solid fa-newspaper gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>Brand Magazine Layout</p>
+            <span>Books &amp; Magazines</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-cat="sticker">
+          <div class="gallery-thumb" style="background: linear-gradient(135deg, #F5821F 0%, #1E5CB3 100%);">
+            <i class="fa-solid fa-compact-disc gallery-icon"></i>
+          </div>
+          <div class="gallery-overlay">
+            <p>CD / DVD Cover Print</p>
+            <span>Stickers &amp; Labels</span>
+          </div>
+        </div>
+
+      </div><!-- /gallery-grid -->
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section class="process section section-alt" id="process">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">How It Works</p>
+        <h2 class="section-title">Simple <em>3-Step</em> Process</h2>
+      </div>
+
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>Share Your Idea</h3>
+          <p>Tell us what you need — we'll listen, ask the right questions, and guide you.</p>
+        </div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-icon"><i class="fa-solid fa-pencil-ruler"></i></div>
+          <h3>We Design &amp; Proof</h3>
+          <p>Our designers create a print-ready proof for your approval before we run the press.</p>
+        </div>
+        <div class="step-connector" aria-hidden="true"></div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Print &amp; Deliver</h3>
+          <p>We print with precision and deliver to your doorstep, ready to impress.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / FOOTER ===================== -->
+  <footer class="contact section" id="contact">
+    <div class="container contact-grid">
+
+      <!-- Brand col -->
+      <div class="contact-brand">
+        <a href="#home" class="logo footer-logo" aria-label="Tahsan Design">
+          <span class="logo-tahsan">tahsan</span><span class="logo-design">DESIGN</span><sup class="logo-reg">®</sup>
+        </a>
+        <p class="footer-tagline">Let Knowledge lead you to success.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"  class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"  class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"   class="social-btn"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="contact-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="contact-col">
+        <h4 class="footer-heading">Services</h4>
+        <ul class="footer-list">
+          <li><a href="#services">Business Cards</a></li>
+          <li><a href="#services">Flyers &amp; Brochures</a></li>
+          <li><a href="#services">Banners &amp; Posters</a></li>
+          <li><a href="#services">Books &amp; Magazines</a></li>
+          <li><a href="#services">Labels &amp; Stickers</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="contact-col">
+        <h4 class="footer-heading">Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Dhaka, Bangladesh</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+8801XXXXXXXXX">+880 1X-XXXX-XXXX</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@tahsandesign.com">info@tahsandesign.com</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-globe"></i>
+            <a href="http://tahsandesign.com">tahsandesign.com</a>
+          </li>
+        </ul>
+      </div>
+
+    </div><!-- /contact-grid -->
+
+    <div class="footer-bar">
+      <div class="container footer-bar-inner">
+        <p>&copy; <span id="year"></span> Tahsan Design. All rights reserved.</p>
+        <p>Designed with <i class="fa-solid fa-heart" style="color:var(--red)"></i> in Dhaka</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
